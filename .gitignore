@@ -1,0 +1,4 @@
+# it ignores node_modules folder
+node_modules
+# i will not share my screts 
+.env
